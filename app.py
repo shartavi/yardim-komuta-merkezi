@@ -389,7 +389,7 @@ with sekme3:
         st.header("👑 Manuel Gönüllü Kayıt Paneli")
         st.write("Yönetici yetkisiyle sisteme doğrudan yeni bir saha gönüllüsü ekleyin (SMS onayı gerekmez).")
         
-        y_g_il = st.selectbox("Gönüllü İli", list(TURKIRES_ADRES.keys() if 'TURKIRES_ADRES' in locals() else list(TURKIYE_ADRES.keys())), key="y_g_il")
+        y_g_il = st.selectbox("Gönüllü İli", list(TURKIYE_ADRES.keys()), key="y_g_il")
         y_g_ilce = st.selectbox("Gönüllü İlçesi", TURKIYE_ADRES[y_g_il], key="y_g_ilce")
         
         with st.form("yonetici_g_form", clear_on_submit=True):
